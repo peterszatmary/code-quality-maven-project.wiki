@@ -1,4 +1,4 @@
-# What you can find in this maven project and how it works #
+# What you can find in this maven project and how it works
 
 
 
@@ -7,7 +7,7 @@
 - controlling version of java in source and target
 
 
-# Checkstyle #  
+# Checkstyle
 
 on verify maven phase
 
@@ -17,7 +17,6 @@ Maven ends build with FAILURE and write all violations to stdout :
 
 
 ```
-#!xml
 
 [INFO] Starting audit...
 /home/nue/nue/dev/web/2016/MavenProjectStarter/src/main/java/maven/project/starter/App.java:20:13: error: Must have at least one statement.
@@ -36,9 +35,7 @@ Checkstyle can generate also reports but in my opinion this is unnecessary becau
 
 
 ```
-#!xml
-
- <plugin>
+<plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-checkstyle-plugin</artifactId>
                 <version>2.17</version>
@@ -62,7 +59,7 @@ Checkstyle can generate also reports but in my opinion this is unnecessary becau
 
 
 
-# PMD #  
+# PMD 
 
 on verify maven phase
 
@@ -72,7 +69,6 @@ Maven ends build with FAILURE and write all violations to generated file {your-p
 
 
 ```
-#!xml
 
 <?xml version="1.0" encoding="UTF-8"?>
 <pmd version="5.3.5" timestamp="2015-12-27T13:04:35.894">
@@ -95,8 +91,6 @@ PMD can generate also reports but in my opinion this is unnecessary because PMD 
 
 
 ```
-#!xml
-
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-pmd-plugin</artifactId>
@@ -121,7 +115,7 @@ PMD can generate also reports but in my opinion this is unnecessary because PMD 
 ```
 
 
-# Jacoco - The Code coverage tool #
+# Jacoco - The Code coverage tool
 
 
 There are more code coverage tools. FOr example :
@@ -150,7 +144,6 @@ With Jacoco you need to run **mvn test** and if you would like to have also repo
 
 
 ```
-#!xml
 
             <!-- JACoCo code coverage plugin -->
             <plugin>
@@ -225,7 +218,7 @@ With Jacoco you need to run **mvn test** and if you would like to have also repo
  
 
 
-# Controlling version of java on build #
+# Controlling version of java on build
 
 For this is used maven-compiler-plugin. I controll target and source java version with it.
 
@@ -233,7 +226,6 @@ For this is used maven-compiler-plugin. I controll target and source java versio
 
 
 ```
-#!xml
 
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -247,7 +239,7 @@ For this is used maven-compiler-plugin. I controll target and source java versio
 ```
 
 
-# FindBugs # 
+# FindBugs
 
 
 On verify maven phase.
@@ -261,7 +253,6 @@ After this maven tell you if you have errors and end build with FAILURE.
 
 
 ```
-#!xml
 
 [INFO] 
 [INFO] >>> findbugs-maven-plugin:3.0.3:check (findbugs-verify) > :findbugs @ maven.project.starter >>>
@@ -295,7 +286,6 @@ Than you can run **mvn findbugs:gui** or see in generated files.
 ## Maven code fragment : ##
 
 ```
-#!xml
 
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
