@@ -206,10 +206,11 @@ With Jacoco you need to run **mvn test** and if you would like to have also repo
 
  jacoco-default-report  generates for you something like this :
 
-![jacoco-1.png](https://bitbucket.org/repo/BqM8z5/images/2013539414-jacoco-1.png)
+![results](https://github.com/peterszatmary/just-like-that/blob/master/imgs/code-quality-project/results.png)
 
+![jacoco table](https://github.com/peterszatmary/just-like-that/blob/master/imgs/code-quality-project/jacoco-table.png)
 
-![jacoco-2.png](https://bitbucket.org/repo/BqM8z5/images/1263431679-jacoco-2.png)
+![jacoco clas example](https://github.com/peterszatmary/just-like-that/blob/master/imgs/code-quality-project/class-jacoco.png)
 
 
 
